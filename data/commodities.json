@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-12 09:00 (CCT)",
+  "last_updated": "2026-12-14 09:00 (CCT)",
   "previous_working_day": "2026-12-11",
   "fx_rates": {
     "source": "CFETS & Real-Time Spot",
-    "date": "12/12/2026 9:15 (CCT)",
-    "live_timestamp": "2026-12-12 00:18:48 (CCT)",
-    "usd_cny": 6.6882,
-    "usd_change_bps": -256.0,
-    "eur_cny": 7.2252,
-    "eur_change_bps": -2540.0
+    "date": "14/12/2026 9:15 (CCT)",
+    "live_timestamp": "2026-12-14 23:32:11 (CCT)",
+    "usd_cny": 6.688,
+    "usd_change_bps": -258.0,
+    "eur_cny": 7.2107,
+    "eur_change_bps": -2685.0
   },
   "sge_pt9995": {
     "trading_date": "2026-12-11",
@@ -79,7 +79,7 @@
       "source_url": "https://zhis.315i.com/exponent/main/002?productClassId=002001&columnClassId=002001001&priceIndexClassId=002001001001"
     },
     "beijing_diesel_0": {
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "region": "北京 (Beijing)",
       "product": "0号柴油 (0# Diesel)",
       "price_liter": 8.65,
