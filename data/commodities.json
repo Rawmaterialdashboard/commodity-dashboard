@@ -4,11 +4,11 @@
   "fx_rates": {
     "source": "CFETS & Real-Time Spot",
     "date": "16/12/2026 9:15 (CCT)",
-    "live_timestamp": "2026-12-16 04:14:51 (CCT)",
-    "usd_cny": 6.7017,
-    "usd_change_bps": -121.0,
-    "eur_cny": 7.2043,
-    "eur_change_bps": -2749.0
+    "live_timestamp": "2026-12-16 20:18:11 (CCT)",
+    "usd_cny": 6.7073,
+    "usd_change_bps": -65.0,
+    "eur_cny": 7.2102,
+    "eur_change_bps": -2690.0
   },
   "sge_pt9995": {
     "trading_date": "2026-12-15",
